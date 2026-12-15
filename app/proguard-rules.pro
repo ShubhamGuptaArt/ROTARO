@@ -1,0 +1,1 @@
+# Keep Rotaro components intact

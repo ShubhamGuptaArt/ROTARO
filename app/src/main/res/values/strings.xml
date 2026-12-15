@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rotaro</string>
+    <string name="brand_wordmark">ROTARO</string>
+    <string name="tile_label">Rotaro</string>
+    <string name="notification_channel_name">Rotation Controls</string>
+    <string name="notification_channel_desc">Quick buttons to rotate or reset screen orientation from the notification shade.</string>
+    <string name="permission_overlay_title">Allow Display Over Other Apps</string>
+    <string name="permission_overlay_body">Rotaro uses an invisible zero-touch layer to force any orientation—including upside down—across other apps.</string>
+    <string name="permission_overlay_action">Enable Access</string>
+    <string name="section_fixed">ORIENTATIONS</string>
+    <string name="section_auto">SMART AUTO</string>
+    <string name="section_controls">CONTROLS</string>
+    <string name="action_lock_current">Lock Current</string>
+    <string name="action_turn_off">Turn Off</string>
+    <string name="action_rotate_90">Rotate +90°</string>
+    <string name="floating_title">Floating Quick Button</string>
+    <string name="floating_desc">Draggable edge button for instant rotation</string>
+    <string name="tile_title">Quick Settings Tile</string>
+    <string name="tile_desc">Action when tapping Rotaro in Quick Settings</string>
+    <string name="tile_toggle">Toggle</string>
+    <string name="tile_cycle">Cycle</string>
+    <string name="sync_title">System Settings Sync</string>
+    <string name="sync_desc">Mirror locked angle to Android rotation settings</string>
+    <string name="sync_desc_needed">Grant Modify System Settings for broader app &amp; lock screen support</string>
+    <string name="notif_title">Shade Controls</string>
+    <string name="notif_desc_on">Quick rotate bar enabled in notification shade</string>
+    <string name="notif_desc_off">Allow notifications to show one-tap rotate bar</string>
+    <string name="boot_title">Restore on Restart</string>
+    <string name="boot_desc">Resume active mode automatically after reboot</string>
+    <string name="action_allow">Allow</string>
+    <string name="footnote_os_limits">Some system lock screens, camera, or banking apps ignore overlay orientation. Enable System Settings Sync for extra compatibility.</string>
+</resources>

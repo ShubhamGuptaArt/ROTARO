@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#09090B</color>
+    <color name="surface_card">#141418</color>
+    <color name="surface_elevated">#1D1D24</color>
+    <color name="surface_stroke">#272730</color>
+    <color name="accent_vermilion">#FF4726</color>
+    <color name="accent_vermilion_soft">#24FF4726</color>
+    <color name="accent_vermilion_stroke">#73FF4726</color>
+    <color name="text_primary">#F4F4F6</color>
+    <color name="text_secondary">#9494A1</color>
+    <color name="text_muted">#62626E</color>
+    <color name="ink_on_accent">#FFFFFF</color>
+    <color name="status_ok">#22C55E</color>
+    <color name="status_ok_soft">#1F22C55E</color>
+    <color name="notif_pill_idle">#CC1E1E26</color>
+    <color name="notif_pill_stroke">#33FFFFFF</color>
+    <color name="bubble_bg">#EB141419</color>
+    <color name="ripple_light">#24FFFFFF</color>
+</resources>

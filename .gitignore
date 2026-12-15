@@ -1,0 +1,27 @@
+# Gradle & build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Machine-local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+*.hprof
+
+# Signing keys (never commit)
+*.jks
+*.keystore
+keystore.properties
+
+# macOS
+.DS_Store
